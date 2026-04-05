@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0f172a;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  color: #e2e8f0;
+}
+
+/* ✅ IMPORTANT: KEEP THIS (this makes 3×3 grid) */
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+/* Buttons */
+.board button {
+  width: 90px;
+  height: 90px;
+  font-size: 30px;
+  font-weight: bold;
+  border: none;
+  border-radius: 15px;
+  background: #334155;
+  color: #e2e8f0;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Hover */
+.board button:hover {
+  background: #475569;
+  transform: scale(1.05);
+}
+
+/* ✅ FIXED COLOR (proper priority) */
+.board button.x {
+  color: #22c55e;
+}
+
+.board button.o {
+  color: #f59e0b;
+}
+
+/* Reset button */
+.reset {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #334155;
+  color: #e2e8f0;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset:hover {
+  background: #475569;
+  transform: scale(1.05);
+}
